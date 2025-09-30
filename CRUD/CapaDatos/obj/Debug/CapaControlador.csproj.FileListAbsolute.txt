@@ -1,0 +1,6 @@
+C:\Users\sergi\Desktop\CRUD\CRUD-C-Sharp-SQL-Server-POO-Capas-Nivel-Base\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\sergi\Desktop\CRUD\CRUD-C-Sharp-SQL-Server-POO-Capas-Nivel-Base\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\sergi\Desktop\CRUD\CRUD-C-Sharp-SQL-Server-POO-Capas-Nivel-Base\CapaDatos\obj\Debug\CapaControlador.csproj.AssemblyReference.cache
+C:\Users\sergi\Desktop\CRUD\CRUD-C-Sharp-SQL-Server-POO-Capas-Nivel-Base\CapaDatos\obj\Debug\CapaControlador.csproj.CoreCompileInputs.cache
+C:\Users\sergi\Desktop\CRUD\CRUD-C-Sharp-SQL-Server-POO-Capas-Nivel-Base\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\sergi\Desktop\CRUD\CRUD-C-Sharp-SQL-Server-POO-Capas-Nivel-Base\CapaDatos\obj\Debug\CapaDatos.pdb
